@@ -1,0 +1,887 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲精久在久久狼人美亚免费_影音资源聚合平台_亚洲精久内容导航</title>
+<meta name="description" content="亚洲精久在久久狼人美亚免费打造一站式影音资源聚合平台，久久狼人美亚免费栏目持续更新高清片源与观看指南，内容分类清晰、检索便捷。">
+<meta name="keywords" content="亚洲精久,久久狼人,美亚免费,影音资源,高清片源,资源聚合">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="亚洲精久在久久狼人美亚免费_影音资源聚合平台">
+<meta property="og:description" content="亚洲精久在久久狼人美亚免费打造一站式影音资源聚合平台，久久狼人美亚免费栏目持续更新高清片源与观看指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-deep:#123c58;
+  --brand-light:#47a3d8;
+  --accent:#e8893a;
+  --accent-soft:#fbe6d2;
+  --ink:#1c2733;
+  --ink-2:#41505f;
+  --muted:#69798a;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,60,88,.09);
+  --shadow-hover:0 14px 34px rgba(18,60,88,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-light)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 5%}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 5%;max-width:1180px;margin:0 auto;
+}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.5px}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-light) 100%);
+  color:#fff;display:grid;place-items:center;font-size:1rem;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.3rem;flex-wrap:wrap;align-items:center}
+.nav a{
+  color:var(--ink-2);font-size:.94rem;padding:.4rem .72rem;border-radius:8px;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);outline:none}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(71,163,216,.28),transparent 65%),
+    linear-gradient(150deg,#123c58 0%,#1f5f8b 55%,#2a7ba9 100%);
+  color:#fff;padding:4.4rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-90px;bottom:-120px;width:340px;height:340px;
+  border-radius:50%;background:rgba(232,137,58,.18);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.5rem,3.4vw,2.35rem);color:#fff;margin-bottom:.7rem}
+.hero .lead{font-size:1.02rem;color:#dcebf5;max-width:34em}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.22rem .8rem;border-radius:999px;font-size:.82rem;margin-bottom:1rem;letter-spacing:1px;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.3rem}
+.btn{
+  display:inline-block;padding:.68rem 1.5rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  cursor:pointer;border:0;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#f0984d;transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,137,58,.36);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;backdrop-filter:blur(4px);
+}
+.hero-card h3{font-size:.95rem;color:#fff;letter-spacing:.5px;margin-bottom:.7rem}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#d9e9f4}
+.hero-card li{display:flex;justify-content:space-between;padding:.38rem 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card b{color:#ffd8b0;font-weight:600}
+
+/* ---------- Sections ---------- */
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem;max-width:52em}
+.section-head h2{font-size:clamp(1.25rem,2.4vw,1.7rem);color:var(--brand-deep);position:relative;padding-left:.9rem}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.22em;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-light),var(--accent));
+}
+.section-head p{color:var(--muted);font-size:.96rem;margin:0}
+.alt{background:#fff}
+
+/* Grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd6e8}
+.card h3{font-size:1.06rem;color:var(--brand-deep)}
+.card p{font-size:.93rem;color:var(--ink-2);margin-bottom:.6rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.4rem}
+.tag{
+  font-size:.76rem;color:var(--brand);background:#eaf3f9;border:1px solid #d3e6f2;
+  border-radius:999px;padding:.12rem .62rem;cursor:pointer;transition:background .18s,color .18s;
+}
+.tag:hover,.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap;margin-top:.7rem}
+
+/* Media cards */
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.media-item{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+}
+.media-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.media-item img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#dce7ef;transition:transform .4s}
+.media-item:hover img{transform:scale(1.04)}
+.media-body{padding:1.05rem 1.15rem 1.2rem}
+.media-body h3{font-size:1rem;margin-bottom:.4rem}
+.media-body p{font-size:.88rem;color:var(--ink-2);margin-bottom:.5rem}
+
+/* Search + filter */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+}
+.toolbar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);
+  border-radius:9px;font-size:.94rem;color:var(--ink);background:#f9fbfd;
+}
+.toolbar input[type="search"]:focus{outline:2px solid var(--brand-light);outline-offset:1px;border-color:var(--brand-light)}
+.filter-chips{display:flex;gap:.4rem;flex-wrap:wrap}
+.chip{
+  font-size:.84rem;border:1px solid var(--line);background:#f4f8fb;color:var(--ink-2);
+  padding:.32rem .78rem;border-radius:999px;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-hint{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+
+/* Article list */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.5rem;margin-bottom:1.1rem;box-shadow:var(--shadow);
+}
+.article h3{font-size:1.08rem;color:var(--brand-deep)}
+.article .meta{font-size:.8rem;color:var(--muted);margin-bottom:.5rem}
+.article p{font-size:.94rem;color:var(--ink-2)}
+.article .actions{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.7rem;font-size:.86rem}
+.action-btn{
+  background:none;border:0;color:var(--muted);cursor:pointer;font-size:.86rem;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.2rem .1rem;transition:color .18s;
+}
+.action-btn:hover{color:var(--brand)}
+.action-btn.on{color:var(--accent);font-weight:600}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{background:#f4f9fd}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-light)}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1rem}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat{background:linear-gradient(160deg,#fff,#eef5fa);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 70%,#2a7ba9);
+  color:#fff;border-radius:18px;padding:2.6rem 6%;text-align:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.2rem,2.4vw,1.6rem)}
+.cta p{color:#d8e9f4;max-width:44em;margin:0 auto 1.4rem}
+
+/* Footer */
+footer{background:#0f2c42;color:#b9cfdd;padding:2.8rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer a{color:#b9cfdd}
+footer a:hover{color:#fff}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;font-size:.82rem;color:#8faabd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.28);z-index:200;
+  transition:transform .35s cubic-bezier(.2,.9,.3,1.2);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(18,60,88,.3);opacity:0;visibility:hidden;
+  transition:opacity .25s,visibility .25s,transform .25s;z-index:120;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-light)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,32,48,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem 1.7rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);position:relative;max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand-deep)}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:0;background:none;font-size:1.4rem;
+  color:var(--muted);cursor:pointer;line-height:1;
+}
+.modal-close:hover{color:var(--accent)}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin:.7rem 0 .3rem}
+.modal input,.modal textarea{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.92rem;font-family:inherit;background:#f9fbfd;
+}
+.modal input:focus,.modal textarea:focus{outline:2px solid var(--brand-light);outline-offset:1px}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3,.media-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.7rem 5% 1rem;
+    flex-direction:column;align-items:stretch;gap:.15rem;box-shadow:0 14px 26px rgba(18,60,88,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.62rem .5rem;border-radius:8px}
+  .hero{padding:3rem 0 2.6rem}
+  .grid-3,.grid-2,.media-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.5rem 0}
+  .toolbar{flex-direction:column;align-items:stretch}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">精</span>
+      亚洲精久
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">平台简介</a>
+      <a href="#library">资源精选</a>
+      <a href="#topics">专题栏目</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">亚洲精久 · 影音资源聚合</span>
+        <h1 id="heroTitle">亚洲精久在久久狼人美亚免费</h1>
+        <p class="lead">亚洲精久在久久狼人美亚免费，是一个围绕亚洲与美亚高清影音内容打造的资源聚合与观看指引平台。我们以久久狼人式持续更新的节奏整理片源信息，把免费可看、画质稳定、分类清晰的内容放到同一入口，帮助用户在短时间内找到真正想看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览资源精选</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台实时概览">
+        <h3>今日更新概览</h3>
+        <ul>
+          <li><span>亚洲精久片源更新</span><b>48 部</b></li>
+          <li><span>久久狼人专题收录</span><b>17 个</b></li>
+          <li><span>美亚免费专区新增</span><b>26 部</b></li>
+          <li><span>高清线路可用率</span><b>98.6%</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="introTitle">亚洲精久平台简介：把分散的影音入口收拢成一份清单</h2>
+        <p>亚洲精久在久久狼人美亚免费的核心价值，不在于堆砌数量，而在于让每一次查找都有明确结果。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>专注亚洲精久内容整理</h3>
+          <p>亚洲精久栏目以亚洲地区出品的电影、剧集、纪录片为主线，按年份、题材、语言三个维度建立索引，让用户在查找时不必依赖模糊记忆。每一部收录内容都配有简介、时长与清晰度标注。</p>
+          <div class="tag-row"><span class="tag">亚洲精久</span><span class="tag">片源索引</span></div>
+        </article>
+        <article class="card">
+          <h3>久久狼人式持续更新</h3>
+          <p>参考久久狼人长期保持内容新鲜度的做法，我们每天固定时段刷新片源库，并在更新日志中标注新增、修复与下架三类状态，让用户对资源变动一目了然，减少反复试错的时间成本。</p>
+          <div class="tag-row"><span class="tag">久久狼人</span><span class="tag">更新日志</span></div>
+        </article>
+        <article class="card">
+          <h3>美亚免费专区筛选</h3>
+          <p>美亚免费专区只保留可直接观看、无需额外付费的条目，并按普通话配音、原声字幕、多语字幕三种形式分类。用户在进入详情前即可判断是否符合自己的观看习惯。</p>
+          <div class="tag-row"><span class="tag">美亚免费</span><span class="tag">免付费观看</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="alt" aria-label="平台数据">
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>3,280+</b><span>亚洲精久收录条目</span></div>
+        <div class="stat"><b>186</b><span>久久狼人专题合辑</span></div>
+        <div class="stat"><b>940+</b><span>美亚免费在线资源</span></div>
+        <div class="stat"><b>24h</b><span>更新响应周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library with search & filter -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="libraryTitle">资源精选：可检索的亚洲精久与美亚免费片单</h2>
+        <p>输入片名、题材或关键词即可实时过滤；点击标签可快速切换分类，所有结果仅来自当前页面收录内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="搜索片名、题材、地区，例如：亚洲精久 / 美亚免费" aria-label="搜索资源">
+        <div class="filter-chips" id="filterChips" role="group" aria-label="分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="asia">亚洲精久</button>
+          <button class="chip" data-filter="wolf">久久狼人</button>
+          <button class="chip" data-filter="free">美亚免费</button>
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示全部收录内容，共 6 条精选条目。</p>
+
+      <div class="media-grid" id="mediaGrid">
+        <article class="media-item" data-cat="asia" data-text="亚洲精久 东京夜行 都市 悬疑 剧集">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="亚洲精久东京夜行都市悬疑剧集封面" loading="lazy">
+          <div class="media-body">
+            <h3>东京夜行 · 都市悬疑剧集</h3>
+            <p>亚洲精久栏目收录的都市悬疑剧，围绕夜班地铁展开三条并行故事线，节奏克制，适合喜欢慢热叙事的观众。</p>
+            <div class="tag-row"><span class="tag">亚洲精久</span><span class="tag">悬疑</span></div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="wolf" data-text="久久狼人 长夜放映室 剧情 合集 纪录">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="久久狼人长夜放映室剧情合集封面图" loading="lazy">
+          <div class="media-body">
+            <h3>长夜放映室 · 剧情合集</h3>
+            <p>久久狼人专题合辑之一，精选六部时长九十分钟左右的剧情片，适合在周末一次性看完一个主题。</p>
+            <div class="tag-row"><span class="tag">久久狼人</span><span class="tag">剧情</span></div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="free" data-text="美亚免费 海岸线 纪录片 自然 高清">
+          <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=70" alt="美亚免费海岸线自然纪录片封面" loading="lazy">
+          <div class="media-body">
+            <h3>海岸线 · 自然纪录片</h3>
+            <p>美亚免费专区中的自然纪录片，四集篇幅记录季风季海岸生态变化，画质稳定，适合大屏观看。</p>
+            <div class="tag-row"><span class="tag">美亚免费</span><span class="tag">纪录片</span></div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="asia" data-text="亚洲精久 山城小馆 美食 生活 轻喜剧">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="亚洲精久山城小馆美食生活轻喜剧封面" loading="lazy">
+          <div class="media-body">
+            <h3>山城小馆 · 美食生活剧</h3>
+            <p>一部围绕小餐馆展开的生活流轻喜剧，亚洲精久条目中少见的轻松题材，适合下饭时随意观看。</p>
+            <div class="tag-row"><span class="tag">亚洲精久</span><span class="tag">生活</span></div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="free" data-text="美亚免费 蓝色信号 科幻 短片 合辑">
+          <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=800&q=70" alt="美亚免费蓝色信号科幻短片合辑封面" loading="lazy">
+          <div class="media-body">
+            <h3>蓝色信号 · 科幻短片合辑</h3>
+            <p>美亚免费科幻短片合辑，收录八部十五分钟以内的作品，主题集中在通讯与孤独两个方向。</p>
+            <div class="tag-row"><span class="tag">美亚免费</span><span class="tag">科幻</span></div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="wolf" data-text="久久狼人 旧片新看 修复 经典 影史">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="久久狼人旧片新看经典修复单元封面" loading="lazy">
+          <div class="media-body">
+            <h3>旧片新看 · 经典修复单元</h3>
+            <p>久久狼人的经典修复单元，按月整理一批经过画质修复的老片，并附上简短的背景说明与看点提示。</p>
+            <div class="tag-row"><span class="tag">久久狼人</span><span class="tag">经典</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" class="alt" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="topicsTitle">专题栏目：从主题出发组织观看顺序</h2>
+        <p>与其零散地找片，不如按专题成组观看。以下栏目由编辑按主题整理，覆盖亚洲精久、久久狼人与美亚免费三条内容线。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>亚洲精久 · 城市与夜生活专题</h3>
+          <p>城市夜景向来是亚洲电影重要的叙事背景。本专题按东京、首尔、曼谷、香港四座城市分组，每组挑选四到六部作品，并标注适合观看的时段与情绪基调。专题内所有条目均来自亚洲精久主库，简介统一控制在百字以内，便于快速决策。</p>
+          <p>为了让专题更耐看，我们在每组末尾附上一段编辑短评，说明这组影片共同的影像语言与叙事节奏，帮助观众理解为什么它们值得放在一起观看。</p>
+          <div class="tag-row"><span class="tag">亚洲精久</span><span class="tag">城市影像</span><span class="tag">专题</span></div>
+        </article>
+        <article class="card">
+          <h3>久久狼人 · 周末长片计划</h3>
+          <p>很多人周末想看的并不是短视频，而是一部能沉下去的长片。久久狼人周末长片计划每期推荐三部时长超过一百二十分钟的作品，按观影顺序排列，并在说明中提示中途适合休息的位置。</p>
+          <p>该计划强调观看体验的完整性：片源画质、音轨状态与字幕同步情况都会在条目中单独标注，减少中途切换带来的割裂感。</p>
+          <div class="tag-row"><span class="tag">久久狼人</span><span class="tag">长片</span><span class="tag">周末</span></div>
+        </article>
+        <article class="card">
+          <h3>美亚免费 · 合家欢时段</h3>
+          <p>美亚免费专区中适合全家一起看的内容并不少，只是需要筛。我们把动物纪录、音乐现场、旅行纪实三类内容单独归档，避开强烈冲突情节，控制单集时长在四十分钟左右，方便按饭点或睡前时段安排。</p>
+          <p>每个条目都会标注语言版本与字幕情况，老人小孩都能跟上剧情，不需要频繁暂停解释。</p>
+          <div class="tag-row"><span class="tag">美亚免费</span><span class="tag">合家欢</span></div>
+        </article>
+        <article class="card">
+          <h3>跨线精选 · 三线交叉的年度片单</h3>
+          <p>当一条内容线不足以概括全年时，我们会在年底做一次交叉整理：从亚洲精久、久久狼人、美亚免费三条线中各取若干条目，组成一份年度片单。入选标准兼顾口碑、可看性与主题代表性。</p>
+          <p>片单附带每部的入选理由，方便用户按兴趣点切入，而不是按排名机械观看。</p>
+          <div class="tag-row"><span class="tag">年度片单</span><span class="tag">跨线精选</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / articles with interactions -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="guideTitle">观看指南与实用解析</h2>
+        <p>从选片到播放，把容易踩坑的环节逐条说明。以下内容均围绕亚洲精久、久久狼人、美亚免费三条内容线展开。</p>
+      </div>
+
+      <article class="article">
+        <h3>如何在亚洲精久条目中快速判断画质与音轨</h3>
+        <div class="meta">发布于 2026-11-28 · 阅读约 4 分钟</div>
+        <p>亚洲精久条目的详情页通常包含三个关键信息：分辨率标注、音轨语言与字幕版本。分辨率标注并不等于实际观感，压缩方式同样重要；音轨语言决定是否需要字幕辅助，而字幕版本则影响阅读节奏。建议优先选择标注了具体码率区间的条目，这类内容的播放稳定性通常更好。</p>
+        <p>如果同时存在多个版本，可以按"原声优先、字幕次之、配音再次"的顺序选择，这样能在保留表演细节的同时降低理解成本。对于纪录片与自然类内容，音轨质量往往比画面更影响沉浸感。</p>
+        <div class="actions">
+          <button class="action-btn like-btn" data-count="126">👍 有用 <span class="num">126</span></button>
+          <button class="action-btn fav-btn">☆ 收藏</button>
+          <button class="action-btn copy-btn" data-link="guide-quality">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <h3>久久狼人更新日志怎么读</h3>
+        <div class="meta">发布于 2026-11-21 · 阅读约 3 分钟</div>
+        <p>久久狼人更新日志分为新增、修复、下架三类。新增代表新收录内容，修复通常指画质或字幕问题得到处理，下架则需要用户及时清理收藏夹中的失效条目。把日志当作阅读顺序的参考，而不是信息噪音，能显著提升查找效率。</p>
+        <p>日志按日期倒序排列，同一天内按内容线分组。如果只想关注某一类内容，可以在筛选器中固定分类，再逐条比对日志，避免被无关更新干扰。</p>
+        <div class="actions">
+          <button class="action-btn like-btn" data-count="98">👍 有用 <span class="num">98</span></button>
+          <button class="action-btn fav-btn">☆ 收藏</button>
+          <button class="action-btn copy-btn" data-link="guide-log">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <h3>美亚免费专区的适用场景与限制</h3>
+        <div class="meta">发布于 2026-12-01 · 阅读约 5 分钟</div>
+        <p>美亚免费专区适合预算有限、又希望稳定观看的用户。它的优势在于条目经过基础筛选，失效概率低；限制则在于内容更新节奏不如付费渠道密集，冷门题材覆盖相对有限。把美亚免费专区当作日常底盘，再配合亚洲精久的专题与久久狼人的合辑，通常能覆盖大部分观看需求。</p>
+        <p>使用上建议先看条目末尾的状态标注，再决定是否加入收藏。状态标注会随更新周期调整，收藏前确认一次，可以省去之后反复清理的麻烦。</p>
+        <div class="actions">
+          <button class="action-btn like-btn" data-count="173">👍 有用 <span class="num">173</span></button>
+          <button class="action-btn fav-btn">☆ 收藏</button>
+          <button class="action-btn copy-btn" data-link="guide-free">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="article">
+        <h3>把三条内容线组合成个人观看计划</h3>
+        <div class="meta">发布于 2026-11-14 · 阅读约 4 分钟</div>
+        <p>一个简单可行的组合方式是：工作日看美亚免费的短片与纪录，周末用久久狼人的长片计划，遇到想深入的主题时再回到亚洲精久专题里成组观看。这样既保证了日常的观看频率，也避免了长期只刷同类内容带来的疲劳。</p>
+        <p>计划不必写得很细，但要有一个固定的"找片入口"。把亚洲精久在久久狼人美亚免费作为统一入口收藏在浏览器书签栏，比在多个页面之间跳转更省力。</p>
+        <div class="actions">
+          <button class="action-btn like-btn" data-count="84">👍 有用 <span class="num">84</span></button>
+          <button class="action-btn fav-btn">☆ 收藏</button>
+          <button class="action-btn copy-btn" data-link="guide-plan">🔗 复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问答</h2>
+        <p>整理自用户反馈频率最高的问题，覆盖内容范围、更新节奏与使用方式。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">亚洲精久在久久狼人美亚免费主要收录哪些内容？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>主要覆盖亚洲地区出品的剧情片、剧集与纪录片，以及美亚地区可免费观看的精选条目。久久狼人作为更新节奏的参照，帮助保持内容的新鲜度。三类内容共用同一套索引规则，查找时不必切换多套逻辑。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">美亚免费专区的条目会失效吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>会。任何聚合平台都无法完全避免下架。我们会在更新日志中标注下架状态，并对高频失效的条目做二次筛选。建议收藏前查看条目末尾的状态说明，减少后续清理成本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">久久狼人专题多久更新一次？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>常规专题约每两到三周更新一次，年度片单与大型合辑按季度整理。更新会在日志中提前一到两天预告，方便用户按自己的节奏安排观看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">页面支持按关键字搜索吗？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>支持。资源精选区提供实时过滤，输入片名、题材或地区即可筛出匹配条目，也可配合分类标签组合使用。搜索结果会在下方提示行显示数量变化。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何提交一条值得收录的内容？<span class="arrow">▾</span></button>
+        <div class="faq-a"><p>可通过页面底部的投稿入口提交，填写片名、地区、题材与推荐理由即可。我们会在一周内完成初步核对，符合收录规则的条目会进入待更新队列。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">从今天开始，用一份清单管理你的观看</h2>
+        <p>亚洲精久在久久狼人美亚免费，把三条内容线的查找入口合在一起。收藏本页，下一次想看电影时，不必再从头搜索。</p>
+        <button class="btn btn-primary" id="shareBtn">分享给朋友</button>
+        <button class="btn btn-ghost" id="submitBtn">投稿推荐</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>亚洲精久</h4>
+        <p>亚洲精久在久久狼人美亚免费，是一个围绕亚洲与美亚高清影音内容打造的资源聚合与观看指引平台，持续整理可看、清晰、分类明确的片源信息。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#library">资源精选</a></li>
+          <li><a href="#topics">专题栏目</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容线</h4>
+        <ul>
+          <li><a href="#library">亚洲精久片源索引</a></li>
+          <li><a href="#topics">久久狼人专题合辑</a></li>
+          <li><a href="#faq">美亚免费专区说明</a></li>
+          <li><a href="#contact">投稿与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚洲精久 · 影音资源聚合平台</span>
+      <span>内容整理仅供参考，请支持正版</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- Modal: 投稿 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="modal-close" id="submitClose" aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿推荐</h3>
+    <p>告诉我们一部值得收录的内容，我们会在一周内完成核对。</p>
+    <label for="subName">片名</label>
+    <input id="subName" type="text" placeholder="例如：海岸线">
+    <label for="subType">地区 / 题材</label>
+    <input id="subType" type="text" placeholder="例如：美亚免费 · 纪录片">
+    <label for="subReason">推荐理由</label>
+    <textarea id="subReason" rows="3" placeholder="简单说明为什么值得收录"></textarea>
+    <div style="margin-top:1rem;text-align:right">
+      <button class="btn btn-primary" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: 分享 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+    <button class="modal-close" id="shareClose" aria-label="关闭">×</button>
+    <h3 id="shareTitle">分享给朋友</h3>
+    <p>复制下面的页面地址，粘贴到聊天窗口或社交平台即可。</p>
+    <input id="shareLink" type="text" readonly>
+    <div style="margin-top:1rem;text-align:right">
+      <button class="btn btn-primary" id="shareCopy">复制地址</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "亚洲精久",
+  "alternateName": "亚洲精久在久久狼人美亚免费",
+  "url": "https://example.com/",
+  "description": "亚洲精久在久久狼人美亚免费打造一站式影音资源聚合平台，持续更新高清片源与观看指引。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "亚洲精久",
+    "description": "围绕亚洲与美亚高清影音内容的资源聚合与观看指引平台"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Search & filter ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var grid = document.getElementById('mediaGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.media-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterChips .chip'));
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var text = (item.getAttribute('data-text') + ' ' + item.textContent).toLowerCase();
+      var okCat = activeFilter === 'all' || cat === activeFilter;
+      var okText = q === '' || text.indexOf(q) !== -1;
+      var show = okCat && okText;
+      item.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(shown === 0){
+      searchHint.textContent = '没有找到匹配的内容，试试其他关键词，或切换分类标签。';
+    }else if(q === '' && activeFilter === 'all'){
+      searchHint.textContent = '当前显示全部收录内容，共 ' + shown + ' 条精选条目。';
+    }else{
+      searchHint.textContent = '当前筛选结果：共 ' + shown + ' 条匹配条目。';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* ---------- Like ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var current = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('on')){
+        numEl.textContent = base;
+        btn.classList.remove('on');
+        btn.firstChild.textContent = '👍 有用 ';
+      }else{
+        numEl.textContent = current + 1;
+        btn.classList.add('on');
+        btn.firstChild.textContent = '👍 已赞 ';
+        showToast('感谢反馈，已记录你的点赞');
+      }
+    });
+  });
+
+  /* ---------- Favorite ---------- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* ---------- Copy link ---------- */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(err){}
+    document.body.removeChild(ta);
+    return Promise.resolve();
+  }
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var anchor = btn.getAttribute('data-link');
+      var url = window.location.origin + window.location.pathname + '#' + anchor;
+      copyText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      });
+    });
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Submit modal ---------- */
+  var submitModal = document.getElementById('submitModal');
+  var submitBtn = document.getElementById('submitBtn');
+  var submitClose = document.getElementById('submitClose');
+  var submitSend = document.getElementById('submitSend');
+
+  submitBtn.addEventListener('click', function(){
+    submitModal.classList.add('show');
+    document.getElementById('subName').focus();
+  });
+  submitClose.addEventListener('click', function(){ submitModal.classList.remove('show'); });
+  submitModal.addEventListener('click', function(e){
+    if(e.target === submitModal){ submitModal.classList.remove('show'); }
+  });
+  submitSend.addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    if(!name){
+      showToast('请先填写片名');
+      return;
+    }
+    document.getElementById('subName').value = '';
+    document.getElementById('subType').value = '';
+    document.getElementById('subReason').value = '';
+    submitModal.classList.remove('show');
+    showToast('投稿已提交，我们会在一周内核对');
+  });
+
+  /* ---------- Share modal ---------- */
+  var shareModal = document.getElementById('shareModal');
+  var shareBtn = document.getElementById('shareBtn');
+  var shareClose = document.getElementById('shareClose');
+  var shareLink = document.getElementById('shareLink');
+  var shareCopy = document.getElementById('shareCopy');
+
+  shareBtn.addEventListener('click', function(){
+    shareLink.value = window.location.href;
+    shareModal.classList.add('show');
+  });
+  shareClose.addEventListener('click', function(){ shareModal.classList.remove('show'); });
+  shareModal.addEventListener('click', function(e){
+    if(e.target === shareModal){ shareModal.classList.remove('show'); }
+  });
+  shareCopy.addEventListener('click', function(){
+    shareLink.select();
+    copyText(shareLink.value).then(function(){
+      showToast('分享地址已复制');
+    });
+  });
+
+  /* ---------- ESC close modals ---------- */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      submitModal.classList.remove('show');
+      shareModal.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+</html>
